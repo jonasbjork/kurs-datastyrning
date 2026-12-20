@@ -1,0 +1,15 @@
+Trampa AB - IT-avdelningens händelselogg 2026 (utdrag)
+
+2026-01-12  Webbshoppen: ny betalleverantör driftsatt
+2026-02-03  Ekonomisystemet: årsbokslut 2025 klart
+2026-03-16  Kassasystemet v4.1: säkerhetsuppdatering i alla butiker
+2026-04-20  Nyhetsbrevstjänsten: byte av leverantör
+2026-05-11  Uppsala: ny router i butiken, kassorna offline två timmar
+2026-06-08  Webbshoppen: nytt utseende på kassasidan
+2026-06-29  Göteborg: två nya säsongsanställda i kassan
+2026-08-17  Linköping: butiken stängd för renovering 17-23 augusti
+2026-09-07  Kassasystemet v4.2 (pilot) driftsatt i Malmö. Nyhet: snabbköp utan kundklubb.
+2026-09-07  Malmö: kampanj "Höstservice" startar
+2026-10-05  Stockholm: nytt kortläsarsystem
+2026-11-02  Kassasystemet v4.2: pilotutvärdering skjuts upp till januari
+2026-11-27  Black Friday i alla butiker och webbshoppen
