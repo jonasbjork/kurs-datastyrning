@@ -107,11 +107,15 @@ pip install -r requirements.txt
 `install -r requirements.txt`
 : installerar alla paket som står listade i filen `requirements.txt`.
 
+> [!IMPORTANT]
 > **Kom ihåg:** den virtuella miljön behöver aktiveras på nytt varje gång en ny terminal öppnas. Om ett skript klagar på att `pandas` saknas är det nästan alltid det som har glömts bort.
 
 ## Uppgift 1 - Profilera datan
 
 Innan några regler skrivs behöver teamet förstå hur datan ser ut. Det är precis vad *data profiling* går ut på (DMBOK avsnitt 1.3.9).
+
+> [!TIP]
+> `.csv`-filerna ligger i katalogen `data/`
 
 Kör profileringen av kundregistret:
 
